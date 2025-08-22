@@ -32,7 +32,10 @@
 
 3) 复制代码：将 `src/worker.js` 与 `src/index.html` 内容分别放入同名文件，保存并部署。
 
-4) 可选：设置自定义域（设置 → 域和路由）。
+4) 设置密码：从 Worker 定义环境变量和机密获取设置的密码，可以随时修改
+<img width="701" height="221" alt="image" src="https://github.com/user-attachments/assets/cf3a6a22-4d57-4f2a-b03d-b992b2580421" />
+
+5) 可选：设置自定义域（设置 → 域和路由）。
 
 完成后访问 `https://<name>.<subdomain>.workers.dev/` 即可使用。
 
