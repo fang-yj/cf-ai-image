@@ -72,11 +72,12 @@ const RANDOM_PROMPTS = [
 
 // Passwords for authentication
 // demo: const PASSWORDS = ['P@ssw0rd']
-const PASSWORDS = ['admin123']
+// const PASSWORDS = ['admin123']
 
 
 export default {
   async fetch(request, env) {
+    const PASSWORDS = env.PASSWORD;
     const originalHost = request.headers.get("host");
 
     // CORS Headers
@@ -439,3 +440,4 @@ export default {
     }
   },
 };
+
